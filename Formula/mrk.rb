@@ -1,25 +1,25 @@
 class Mrk < Formula
   desc "Render Markdown beautifully in the terminal: syntax highlighting, tables, themes, and Mermaid diagrams as images."
   homepage "https://github.com/vmeyet/mrk-cli"
-  version "0.11.0"
+  version "0.12.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/vmeyet/mrk-cli/releases/download/v0.11.0/mrk-cli-aarch64-apple-darwin.tar.xz"
-      sha256 "5251680834d778520481983bf6d43a2df40979dbe6e29d8fa54af47a0c100619"
+      url "https://github.com/vmeyet/mrk-cli/releases/download/v0.12.0/mrk-cli-aarch64-apple-darwin.tar.xz"
+      sha256 "4cd0a8418ff01f86b0ae60382c0c37b7a1d57c7f052ce28d3eaa5592f97d06cc"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/vmeyet/mrk-cli/releases/download/v0.11.0/mrk-cli-x86_64-apple-darwin.tar.xz"
-      sha256 "463871e6a8d937ab70aa3c73a72c06b5eea075a8b6b1a2cd25076a8755542e4b"
+      url "https://github.com/vmeyet/mrk-cli/releases/download/v0.12.0/mrk-cli-x86_64-apple-darwin.tar.xz"
+      sha256 "60923c46c5a5d252291ddd4e865f6257b548d24635d553fc3761d6e0375f64eb"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/vmeyet/mrk-cli/releases/download/v0.11.0/mrk-cli-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "01636852bfc0bdde1efbd20bd2e5e57292c8941dcc930095380445f2b12661be"
+      url "https://github.com/vmeyet/mrk-cli/releases/download/v0.12.0/mrk-cli-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "3f9895cc63d9f19c543a82ef9781a8f60397f51346724284261fa4eb287a18f0"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/vmeyet/mrk-cli/releases/download/v0.11.0/mrk-cli-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "c2af820a71eea3195a708bd459a6f7122d5c0ecf3b5c0e7d15f5007abdcbb6e2"
+      url "https://github.com/vmeyet/mrk-cli/releases/download/v0.12.0/mrk-cli-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "7ec428acb11ab8a710a242ddf3ed481d4321385e986eee07dc4c05f2bb3249c7"
     end
   end
   license "MIT"
