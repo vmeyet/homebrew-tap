@@ -1,15 +1,15 @@
 class Revu < Formula
   desc "Review GitLab merge requests and GitHub pull requests from your terminal: a TUI plus scriptable commands."
   homepage "https://github.com/vmeyet/revu-tui"
-  version "0.18.0"
+  version "0.19.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/vmeyet/revu-tui/releases/download/v0.18.0/revu-aarch64-apple-darwin.tar.xz"
-      sha256 "e0fe1350573f0089a28f10e144f6d840683b61c3a44ab4383e31f215f3b92997"
+      url "https://github.com/vmeyet/revu-tui/releases/download/v0.19.0/revu-aarch64-apple-darwin.tar.xz"
+      sha256 "b7246310b3bac300acb05a1a8f0440d0f76ea604351914a83eb7a1ddb11d0f18"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/vmeyet/revu-tui/releases/download/v0.18.0/revu-x86_64-apple-darwin.tar.xz"
-      sha256 "59199e5308f5c8da5da72a078652227e040640762603d4c03428d300163c4873"
+      url "https://github.com/vmeyet/revu-tui/releases/download/v0.19.0/revu-x86_64-apple-darwin.tar.xz"
+      sha256 "dd08a2cbe3e14f0dc3f43a1ca13783176ecec9cc18ede3fe5501f7857d1bd999"
     end
   end
   license "MIT"
