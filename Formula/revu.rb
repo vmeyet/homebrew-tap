@@ -1,22 +1,34 @@
 class Revu < Formula
   desc "Review GitLab merge requests and GitHub pull requests from your terminal: a TUI plus scriptable commands."
   homepage "https://github.com/vmeyet/revu-tui"
-  version "0.20.0"
+  version "0.21.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/vmeyet/revu-tui/releases/download/v0.20.0/revu-aarch64-apple-darwin.tar.xz"
-      sha256 "595766f57e62e0a7f13ab854fcd94d0a33d7f9c835beb0452339609500a5e90b"
+      url "https://github.com/vmeyet/revu-tui/releases/download/v0.21.1/revu-aarch64-apple-darwin.tar.xz"
+      sha256 "f06d923a7b7dad9dc1f36c3ea5b69dd9d47631ddafd469d42881e7dd3b62b39b"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/vmeyet/revu-tui/releases/download/v0.20.0/revu-x86_64-apple-darwin.tar.xz"
-      sha256 "07844d9a15587f3b40c1132d533da2f0de7925131be19ed185c4f0db4e1327e4"
+      url "https://github.com/vmeyet/revu-tui/releases/download/v0.21.1/revu-x86_64-apple-darwin.tar.xz"
+      sha256 "be33bd3487cb08ce36fc8c0d5ab14b93c4f192557525e7544401f75f436b2e24"
+    end
+  end
+  if OS.linux?
+    if Hardware::CPU.arm?
+      url "https://github.com/vmeyet/revu-tui/releases/download/v0.21.1/revu-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "5e99a44890a53515c9e36c17a0df9ae84e090e89fa985d81bff82586bccb573c"
+    end
+    if Hardware::CPU.intel?
+      url "https://github.com/vmeyet/revu-tui/releases/download/v0.21.1/revu-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "5a9c03c9097ff6578a42c3ebc91ec1c97a9d37c3673fd1d3f1bd697a5c7ea3f1"
     end
   end
   license "MIT"
 
   BINARY_ALIASES = {
-    "aarch64-apple-darwin": {},
-    "x86_64-apple-darwin":  {},
+    "aarch64-apple-darwin":      {},
+    "aarch64-unknown-linux-gnu": {},
+    "x86_64-apple-darwin":       {},
+    "x86_64-unknown-linux-gnu":  {},
   }.freeze
 
   def target_triple
@@ -39,6 +51,12 @@ class Revu < Formula
       bin.install "revu"
     end
     if OS.mac? && Hardware::CPU.intel?
+      bin.install "revu"
+    end
+    if OS.linux? && Hardware::CPU.arm?
+      bin.install "revu"
+    end
+    if OS.linux? && Hardware::CPU.intel?
       bin.install "revu"
     end
 
