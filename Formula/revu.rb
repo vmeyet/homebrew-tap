@@ -1,25 +1,25 @@
 class Revu < Formula
   desc "Review GitLab merge requests and GitHub pull requests from your terminal: a TUI plus scriptable commands."
-  homepage "https://github.com/vmeyet/revu-tui"
-  version "0.21.1"
+  homepage "https://vmeyet.github.io/projects/revu-tui/"
+  version "0.22.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/vmeyet/revu-tui/releases/download/v0.21.1/revu-aarch64-apple-darwin.tar.xz"
-      sha256 "f06d923a7b7dad9dc1f36c3ea5b69dd9d47631ddafd469d42881e7dd3b62b39b"
+      url "https://github.com/vmeyet/revu-tui/releases/download/v0.22.0/revu-aarch64-apple-darwin.tar.xz"
+      sha256 "e2a0b8a1da7a41aa2ff4733393a3ac05f5c60382621b5d26f9a3fa2bc5bea923"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/vmeyet/revu-tui/releases/download/v0.21.1/revu-x86_64-apple-darwin.tar.xz"
-      sha256 "be33bd3487cb08ce36fc8c0d5ab14b93c4f192557525e7544401f75f436b2e24"
+      url "https://github.com/vmeyet/revu-tui/releases/download/v0.22.0/revu-x86_64-apple-darwin.tar.xz"
+      sha256 "645c892b04fbab9dd6ee21407c5af454de71a0d1e7bdb11fe794f9bf63e3c8f6"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/vmeyet/revu-tui/releases/download/v0.21.1/revu-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "5e99a44890a53515c9e36c17a0df9ae84e090e89fa985d81bff82586bccb573c"
+      url "https://github.com/vmeyet/revu-tui/releases/download/v0.22.0/revu-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "322b7a2e0881a48ffafbf32e7155f69ce87c82e3cb2adfb8875e9de48224736b"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/vmeyet/revu-tui/releases/download/v0.21.1/revu-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "5a9c03c9097ff6578a42c3ebc91ec1c97a9d37c3673fd1d3f1bd697a5c7ea3f1"
+      url "https://github.com/vmeyet/revu-tui/releases/download/v0.22.0/revu-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "2ba520f5f91c2bac2bc0be7e910ca0b46beb557f4178ea8ef7c88117cc734743"
     end
   end
   license "MIT"
